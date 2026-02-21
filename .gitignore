@@ -1,0 +1,7 @@
+IMDB Dataset.csv
+__pycache__/
+*.pyc
+.vscode/
+.ipynb_checkpoints/
+*.log
+.DS_Store
